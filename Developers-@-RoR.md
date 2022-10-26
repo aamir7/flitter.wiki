@@ -17,6 +17,9 @@ This is the standard process of development in Ruby on Rails framework. All of t
 ## Design Approvals
 All features having database changes/additions or dealing with complex logic must be discussed with 'Seniors' and approval will be required before starting implementation. However the task assignee should have prior analysis of design and impact on application w.r.t performance, security, scalability and user experience etc.
 ## Query Performance
+All developers need to analyze their code from performance perspective. Developers should run and EXPLAIN statement on the query and verify the indexes and possible number of rows scanning etc.
+Developers should also visualize the impact of query on a large scattered database i.e. records against that query are not continuous and are in millions.
+Developers should also review their code and run "bullet" gem on their code to avoid any N+1 queries. And also run the "rake-mini-profiler" for any computation/memory impact due to their code.
 ## Security Analysis
 ## Coding Conventions/Styles
 ## Test Cases
